@@ -15,7 +15,7 @@ that runs in a working tape deck of the 70s, 80s or 90s.
 Windows (Default UI and Columns UI, 64 and 32 bit) and macOS (Apple silicon and Intel) · fullscreen across one
 or more monitors · free · also available as a plug-in for Winamp / WACUP and AIMP
 
-**[Download the latest version](../../releases/latest)** · [foobar2000 component page](https://www.foobar2000.org/components/view/foo_fomalhaut) · Videos: [1.3 – Cassette mode and AIMP](https://youtu.be/P4ajUVvxVA4) · [1.2 – presentation](https://youtu.be/Ecsgio12U5g)
+**[Download the latest version](../../releases/latest)** · [Changelog](CHANGELOG.md) · [foobar2000 component page](https://www.foobar2000.org/components/view/foo_fomalhaut) · Videos: [1.3 – Cassette mode and AIMP](https://youtu.be/P4ajUVvxVA4) · [1.2 – presentation](https://youtu.be/Ecsgio12U5g)
 
 ![Fomalhaut in foobar2000](docs/screenshots/readme/hero.jpg)\
 *Two Fomalhaut panels on top of the layout.*
